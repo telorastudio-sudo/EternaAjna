@@ -1,0 +1,128 @@
+/* ===========================
+HEADER
+=========================== */
+
+.header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:999;
+
+    background:rgba(255,255,255,.88);
+
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+
+    border-bottom:1px solid rgba(106,13,173,.08);
+
+    transition:background .3s ease, box-shadow .3s ease;
+
+}
+
+.header.scrolled{
+
+    background:rgba(255,255,255,.97);
+    box-shadow:0 4px 24px rgba(106,13,173,.1);
+
+}
+
+.header .container{
+
+    height:86px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+}
+
+.logo img{
+
+    height:92px;
+    transition:transform .3s ease;
+
+}
+
+.logo:hover img{
+    transform:scale(1.04);
+}
+
+.nav-links{
+
+    display:flex;
+
+    gap:36px;
+
+    align-items:center;
+
+}
+
+.nav-links a{
+
+    color:var(--heading);
+
+    font-weight:500;
+    font-size:15px;
+
+    transition:.3s;
+
+    position:relative;
+
+}
+
+.nav-links a::after{
+
+    content:"";
+    position:absolute;
+    bottom:-4px;
+    left:0;
+    width:0;
+    height:2px;
+    background:linear-gradient(90deg,var(--primary),var(--secondary));
+    border-radius:2px;
+    transition:.3s ease;
+
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after{
+
+    width:100%;
+
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+
+    color:var(--primary);
+
+}
+
+.menu-btn{
+
+    display:none;
+
+    background:none;
+
+    border:none;
+
+    font-size:24px;
+
+    color:var(--heading);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.menu-btn:hover{
+    color:var(--primary);
+}

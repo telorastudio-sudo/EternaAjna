@@ -1,0 +1,30 @@
+.legal-section{
+    background:#f9f6fd;
+    padding-top:160px;
+    padding-bottom:80px;
+}
+
+.legal-card{
+    background:white;
+    padding:50px;
+    margin-bottom:28px;
+    border-radius:24px;
+    box-shadow:var(--shadow);
+    border:1px solid rgba(106,13,173,.06);
+    max-width:900px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.legal-card h2{
+    font-size:28px;
+    margin-bottom:18px;
+    color:var(--heading);
+    padding-bottom:14px;
+    border-bottom:2px solid var(--primary-light);
+}
+
+.legal-card p{
+    line-height:1.85;
+    color:var(--text);
+}

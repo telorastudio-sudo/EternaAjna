@@ -1,0 +1,294 @@
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+
+    background:linear-gradient(160deg,#1a0f2e 0%,#241A35 60%,#2d1a4a 100%);
+
+    color:rgba(255,255,255,.8);
+
+    padding:80px 0 0;
+
+    position:relative;
+    overflow:hidden;
+
+}
+
+footer::before{
+    content:"";
+    position:absolute;
+    width:400px;
+    height:400px;
+    border-radius:50%;
+    background:rgba(138,43,226,.07);
+    top:-150px;
+    right:-100px;
+    pointer-events:none;
+}
+
+footer::after{
+    content:"";
+    position:absolute;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:rgba(106,13,173,.06);
+    bottom:50px;
+    left:-80px;
+    pointer-events:none;
+}
+
+.footer-grid{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1.3fr 1fr;
+
+    gap:50px;
+
+    align-items:start;
+
+    position:relative;
+    z-index:2;
+
+}
+
+.footer-brand p{
+
+    color:rgba(255,255,255,.6);
+    font-size:15px;
+    line-height:1.75;
+    margin-top:16px;
+    display:block;
+
+}
+
+.footer-logo{
+
+    height:72px;
+
+    margin-bottom:0;
+
+    filter:brightness(1.1);
+
+}
+
+.footer-tagline{
+
+    color:rgba(255,255,255,.55);
+
+    font-size:14px;
+
+    margin-top:8px;
+    margin-bottom:0 !important;
+
+}
+
+footer h4{
+
+    color:white;
+
+    margin-bottom:22px;
+
+    font-size:17px;
+    letter-spacing:.3px;
+
+    position:relative;
+    padding-bottom:12px;
+
+}
+
+footer h4::after{
+    content:"";
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:32px;
+    height:2px;
+    background:linear-gradient(90deg,var(--primary),var(--secondary));
+    border-radius:2px;
+}
+
+footer ul{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+footer ul li a{
+
+    color:rgba(255,255,255,.65);
+    font-size:14px;
+    transition:.3s;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+}
+
+footer ul li a::before{
+    content:"›";
+    color:var(--secondary);
+    font-size:18px;
+    line-height:1;
+    transition:.3s;
+}
+
+footer ul li a:hover{
+
+    color:white;
+    transform:translateX(4px);
+
+}
+
+footer ul li a:hover::before{
+    color:var(--primary);
+    transform:translateX(4px);
+}
+
+/* Contact info items */
+.footer-contact-item{
+
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    margin-bottom:16px;
+    color:rgba(255,255,255,.65);
+    font-size:14px;
+    line-height:1.65;
+
+}
+
+.footer-contact-item a{
+    color:rgba(255,255,255,.65);
+    transition:.3s;
+}
+
+.footer-contact-item a:hover{
+    color:white;
+}
+
+.footer-contact-icon{
+
+    width:36px;
+    height:36px;
+    border-radius:10px;
+    background:rgba(138,43,226,.2);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+
+}
+
+.footer-contact-icon i{
+
+    color:var(--secondary);
+    font-size:14px;
+
+}
+
+.footer-social{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:14px;
+
+}
+
+.footer-social a{
+
+    width:44px;
+
+    height:44px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.07);
+
+    font-size:17px;
+
+    color:rgba(255,255,255,.7);
+
+    transition:.35s;
+
+    border:1px solid rgba(255,255,255,.06);
+
+}
+
+.footer-social a:hover{
+
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    color:white;
+    transform:translateY(-5px);
+    border-color:transparent;
+    box-shadow:0 8px 20px rgba(106,13,173,.35);
+
+}
+
+.copyright{
+
+    margin-top:60px;
+
+    border-top:1px solid rgba(255,255,255,.07);
+
+    padding:24px 0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+    position:relative;
+    z-index:2;
+
+}
+
+.copyright p{
+
+    color:rgba(255,255,255,.45);
+    font-size:13px;
+    display:block;
+    margin:0;
+
+}
+
+.legal-links{
+
+    margin:0;
+
+}
+
+.legal-links a{
+
+    display:block;
+
+    color:rgba(255,255,255,.45);
+
+    font-size:13px;
+
+    transition:.3s;
+
+}
+
+.legal-links a:hover{
+    color:rgba(255,255,255,.8);
+}
